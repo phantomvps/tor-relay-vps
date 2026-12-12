@@ -73,3 +73,8 @@ See [Tor relay hosting](https://phantomvps.com/tor-relay-hosting?ref=github).
 MIT
 
 Related: [server-install-scripts](https://github.com/phantomvps/server-install-scripts) has more tested setup scripts and ready apps for Ubuntu and Debian; guides at [phantomvps.com/blog](https://phantomvps.com/blog?ref=github).
+
+## Docs and mirrors
+
+- Docs: [First SSH login docs](https://phantomvps.com/docs/first-ssh-login?ref=github)
+- Primary repository: [GitHub](https://github.com/phantomvps/tor-relay-vps). Read-only mirror: [GitLab](https://gitlab.com/phantomvps/tor-relay-vps), synced daily. Please open issues and pull requests on GitHub.
